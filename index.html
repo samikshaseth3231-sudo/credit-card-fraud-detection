@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fraud Detection</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💳 Credit Card Fraud Detection</h1>
+
+    <div class="form">
+        <input id="amount" placeholder="Transaction Amount">
+        <input id="hour" placeholder="Transaction Hour (0-23)">
+        <input id="device" placeholder="Device Trust Score">
+        <input id="velocity" placeholder="Transactions in last 24h">
+        <input id="age" placeholder="Cardholder Age">
+
+        <button onclick="predict()">Predict</button>
+    </div>
+
+    <div id="result" class="result-box"></div>
+
+    <!-- Toggle -->
+    <div class="toggle">
+        <label class="switch">
+            <input type="checkbox" id="themeToggle">
+            <span class="slider"></span>
+        </label>
+        <span>Toggle Theme</span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
